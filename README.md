@@ -15,13 +15,13 @@ Smooth line tracking using Kivy's Line graphics instruction
 
 You can add several geometric shapes with a single click:
 
-Linha fixa – draws a diagonal green line
+straight line
 
-Retângulo – draws a centered blue rectangle
+Retangle
 
-Círculo – draws an orange circle (new)
+Círcle 
 
-Triângulo – draws a yellow triangle (new)
+Triangle
 
 🧹 Clear Canvas
 
@@ -55,3 +55,16 @@ pip install kivy
 Run the application:
 
 python main.py
+
+<img width="1600" height="900" alt="Screenshot from 2025-12-27 16-06-52" src="https://github.com/user-attachments/assets/685115c8-b653-4d03-9503-5706696149ce" />
+
+
+<img width="1600" height="900" alt="Screenshot from 2025-12-27 16-06-43" src="https://github.com/user-attachments/assets/e8eb82ea-6c4b-4ed7-a287-bd2c47941b42" />
+
+
+<img width="1600" height="900" alt="Screenshot from 2025-12-27 16-08-00" src="https://github.com/user-attachments/assets/ad599075-7a2a-436b-a2de-560d3a4c114f" />
+
+
+
+
+
